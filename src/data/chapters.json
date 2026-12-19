@@ -1,0 +1,461 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction",
+    "kicker": "Computing foundations, Python, and problem solving",
+    "summary": "Build the mental model behind modern computers, programming languages, Python, algorithms, and the software-development process.",
+    "topics": ["Computer architecture", "Number systems", "Python setup", "Algorithms"],
+    "objectives": [
+      "Explain the components and principles of modern computers.",
+      "Distinguish machine, assembly, and high-level languages.",
+      "Describe Python's development, strengths, and common tools.",
+      "Use algorithms, pseudocode, and flowcharts to plan solutions."
+    ],
+    "cards": [
+      {
+        "label": "Core idea",
+        "title": "The stored-program computer",
+        "body": "Modern computers are digital, programmable, and automatic. In the Von Neumann model, instructions and data are stored in memory and processed by the CPU.",
+        "points": ["CPU: control unit, ALU, and registers", "Memory stores active instructions and data", "Input supplies data; output communicates results"]
+      },
+      {
+        "label": "Names to know",
+        "title": "People behind the ideas",
+        "body": "Connect each name to a contribution; this is a natural exam-matching topic.",
+        "points": ["Charles Babbage: analytical engine", "Ada Lovelace: early published algorithm", "George Boole: Boolean logic", "Alan Turing: computability", "John von Neumann: stored-program architecture"]
+      },
+      {
+        "label": "Number systems",
+        "title": "Why computers use binary",
+        "body": "Digital hardware represents two stable states efficiently as 0 and 1. Signed numbers can reserve a high bit for sign, while two's complement makes signed arithmetic practical.",
+        "points": ["Binary is base 2", "Hexadecimal is a compact base-16 view of bits", "Two's complement supports efficient addition of signed values"]
+      },
+      {
+        "label": "Python focus",
+        "title": "Why Python is used for learning",
+        "body": "Python is a high-level, interpreted, general-purpose language with readable syntax and a broad library ecosystem.",
+        "points": ["Interactive shell gives immediate feedback", "Jupyter supports code, output, and notes together", "VS Code supports larger scripts and projects"]
+      },
+      {
+        "label": "Problem solving",
+        "title": "Plan before you code",
+        "body": "An algorithm is a finite sequence of steps for completing a task. Pseudocode describes those steps in structured language; a flowchart shows them visually.",
+        "points": ["Understand the problem", "Identify inputs, processing, and outputs", "Design, implement, test, then maintain"]
+      },
+      {
+        "label": "Exam watch",
+        "title": "Do not mix these up",
+        "body": "Hardware is the physical system; software gives it instructions. A program is an implementation, while an algorithm is the language-independent plan behind it.",
+        "points": ["P problems have polynomial-time solutions", "NP focuses on polynomial-time verification on a nondeterministic model", "Syntax, runtime, and logic errors fail in different ways"]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Essential Building Blocks",
+    "kicker": "Names, values, operators, expressions, and statements",
+    "summary": "Learn the vocabulary and grammar used to assemble correct Python programs, from identifiers and data types to expressions and compound statements.",
+    "topics": ["Identifiers", "Data types", "Operators", "Statements"],
+    "objectives": [
+      "Create valid, meaningful Python identifiers.",
+      "Choose suitable simple and compound data types.",
+      "Compose expressions with operators and built-in functions.",
+      "Use assignment, input, print, and indentation correctly."
+    ],
+    "cards": [
+      {
+        "label": "Vocabulary",
+        "title": "Identifiers and naming",
+        "body": "An identifier names a variable, function, class, object, or module. It must begin with a letter or underscore, then may contain letters, digits, or underscores.",
+        "points": ["Names are case-sensitive", "Keywords cannot be identifiers", "Use snake_case for variables and functions", "Use PascalCase for classes"]
+      },
+      {
+        "label": "Types",
+        "title": "Simple values",
+        "body": "Python's core numeric types include int, float, bool, and complex. A complex literal uses j for the imaginary part.",
+        "points": ["bool values are True and False", "type(value) reveals a value's type", "Conversions include int(), float(), str(), and bool()"]
+      },
+      {
+        "label": "Collections",
+        "title": "Compound values at a glance",
+        "body": "Strings, lists, and tuples are ordered sequences; sets contain unique unordered values; dictionaries map keys to values.",
+        "points": ["List: mutable, uses []", "Tuple: immutable, usually uses ()", "Set and dictionary both use {}, but a dictionary stores key:value pairs"]
+      },
+      {
+        "label": "Operators",
+        "title": "Know what each family tests",
+        "body": "Arithmetic computes values, comparison produces booleans, logical operators combine conditions, and assignment stores results.",
+        "points": ["/ gives true division; // gives floor division", "% gives the remainder; ** gives powers", "== compares values; is compares identity", "in tests membership"]
+      },
+      {
+        "label": "Statements",
+        "title": "From expressions to programs",
+        "body": "Simple statements perform one direct action. Compound statements such as if, for, while, def, class, and try control an indented block.",
+        "points": ["input() returns a string", "print() displays values", "Assignment binds a name to an object", "Indentation defines code blocks"]
+      },
+      {
+        "label": "Exam watch",
+        "title": "Trace expressions carefully",
+        "body": "Apply precedence before evaluating an expression: powers, multiplication/division, addition/subtraction, comparisons, then logical operators.",
+        "points": ["Use parentheses when intent may be unclear", "Strings can be indexed from 0", "f-strings place expressions inside braces", "A tuple cannot have an individual item reassigned"]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Flow Control",
+    "kicker": "Decisions, repetition, and loop control",
+    "summary": "Direct program execution with conditional branches and loops, then refine that flow with break, continue, and loop else clauses.",
+    "topics": ["if statements", "for loops", "while loops", "break & continue"],
+    "objectives": [
+      "Use if, if-else, and if-elif-else correctly.",
+      "Iterate through an iterable with for.",
+      "Repeat while a condition remains true.",
+      "Alter loop flow with break and continue."
+    ],
+    "cards": [
+      {
+        "label": "Selection",
+        "title": "Choose the right branch shape",
+        "body": "Use if for an optional action, if-else for exactly two paths, and an if-elif-else chain for several mutually exclusive paths.",
+        "points": ["Each condition is a Boolean expression", "Only the first true branch in a chain runs", "The final else is the fallback"]
+      },
+      {
+        "label": "for loop",
+        "title": "Iterate through known items",
+        "body": "A for loop takes each item from an iterable such as a string, list, tuple, or range and runs its block once for that item.",
+        "points": ["range(stop) begins at 0", "range(start, stop, step) excludes stop", "A for loop is natural when the items are known"]
+      },
+      {
+        "label": "while loop",
+        "title": "Repeat under a condition",
+        "body": "A while loop is useful when the number of repetitions is not known in advance. Its condition must eventually become false unless another exit is used.",
+        "points": ["Initialize state before the loop", "Update state inside the loop", "A missing update can create an infinite loop"]
+      },
+      {
+        "label": "Loop control",
+        "title": "break, continue, and else",
+        "body": "break exits the nearest loop immediately. continue skips the remainder of the current iteration and moves to the next one.",
+        "points": ["Loop else runs after normal completion", "Loop else is skipped when break exits the loop", "Use control statements deliberately; they can hide flow"]
+      },
+      {
+        "label": "Trace it",
+        "title": "Follow state one iteration at a time",
+        "body": "For output questions, make a small table for the loop variable, condition, updated values, and printed output.",
+        "points": ["Check the first value", "Check whether stop is included", "Track updates before starting the next iteration"]
+      },
+      {
+        "label": "Exam watch",
+        "title": "Common control-flow mistakes",
+        "body": "A condition using = is invalid because assignment and comparison differ. Incorrect indentation changes which statements belong to a branch or loop.",
+        "points": ["Use == for equality", "Remember range's stop is exclusive", "A for loop can be rewritten as a while loop", "Avoid changing a collection unexpectedly while iterating"]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Errors & Exceptions",
+    "kicker": "Recognize failures and recover cleanly",
+    "summary": "Separate syntax, runtime, and logic errors, then protect risky operations with precise exception handling.",
+    "topics": ["Error types", "try & except", "else & finally", "raise & assert"],
+    "objectives": [
+      "Distinguish syntax, runtime, and logic errors.",
+      "Recognize common built-in exceptions.",
+      "Handle expected failures with try-except.",
+      "Use raise and assert intentionally."
+    ],
+    "cards": [
+      {
+        "label": "Diagnosis",
+        "title": "Three kinds of failure",
+        "body": "Syntax errors break Python's grammar, runtime errors raise exceptions while the program runs, and logic errors produce incorrect behaviour despite valid code.",
+        "points": ["An IDE can flag many syntax errors", "Exceptions expose runtime problems", "Logic errors require testing and reasoning"]
+      },
+      {
+        "label": "Common exceptions",
+        "title": "Match the name to the cause",
+        "body": "Precise exception names make handling clearer and are frequently tested.",
+        "points": ["ValueError: valid type expected, unsuitable value", "TypeError: operation used with incompatible type", "NameError: unknown name", "IndexError: sequence index out of range", "KeyError: missing dictionary key"]
+      },
+      {
+        "label": "Handling",
+        "title": "Anatomy of try-except",
+        "body": "Put only the operation that may fail in try. Follow it with one or more except clauses that handle specific anticipated errors.",
+        "points": ["Specific exceptions should come before broad ones", "Multiple except clauses may follow one try", "Avoid silently swallowing errors"]
+      },
+      {
+        "label": "Clauses",
+        "title": "else and finally have different jobs",
+        "body": "The else block runs only when the try block completes without an exception. The finally block runs whether an exception occurs or not.",
+        "points": ["Use else for success-only work", "Use finally for cleanup", "Closing resources is a typical cleanup task"]
+      },
+      {
+        "label": "Intentional checks",
+        "title": "raise and assert",
+        "body": "raise deliberately signals an exception. assert checks an assumption and raises AssertionError when its condition is false.",
+        "points": ["Raise built-in or user-defined exceptions", "Custom exceptions normally inherit from Exception", "Assertions are development checks, not normal input validation"]
+      },
+      {
+        "label": "Exam watch",
+        "title": "Protect unpredictable boundaries",
+        "body": "User input, file access, network resources, division, and memory-heavy work are common places for runtime failure.",
+        "points": ["int('A') raises ValueError", "1 / 0 raises ZeroDivisionError", "Opening a missing path can raise FileNotFoundError", "finally does not mean the error was handled"]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Collections & Text Files",
+    "kicker": "Sequences, sets, mappings, comprehensions, and storage",
+    "summary": "Manipulate Python's main collection types, build them concisely with comprehensions, and store text data in files.",
+    "topics": ["Sequences", "Sets", "Dictionaries", "Text files"],
+    "objectives": [
+      "Work with strings, lists, and tuples as sequences.",
+      "Use sets for unique values and dictionaries for mappings.",
+      "Create collections with comprehensions.",
+      "Read, write, append, and close text files."
+    ],
+    "cards": [
+      {
+        "label": "Sequences",
+        "title": "String, list, and tuple",
+        "body": "All three are ordered and indexed from 0. Lists are mutable; strings and tuples are immutable.",
+        "points": ["Negative indices count from the end", "len() returns the number of items", "Membership uses in and not in"]
+      },
+      {
+        "label": "Slicing",
+        "title": "Read the boundaries correctly",
+        "body": "The slice x[start:stop:step] includes start and excludes stop. Missing boundaries use the natural beginning or end.",
+        "points": ["x[:] makes a shallow sequence copy", "x[::-1] reverses a sequence", "A step of 2 selects every second item"]
+      },
+      {
+        "label": "Set",
+        "title": "Unique and unordered",
+        "body": "A set stores unique values and supports mathematical set operations. Its items are not accessed by numeric index.",
+        "points": ["| union", "& intersection", "- difference", "^ symmetric difference", "Use set() for an empty set"]
+      },
+      {
+        "label": "Dictionary",
+        "title": "Keys lead to values",
+        "body": "A dictionary stores key:value pairs. Keys must be unique and are used to access their associated values.",
+        "points": ["d[key] accesses a value", "get() can provide a safe default", "keys(), values(), and items() provide views"]
+      },
+      {
+        "label": "Comprehensions",
+        "title": "Build collections from iterables",
+        "body": "A comprehension combines an output expression, a loop, and an optional condition into a compact collection-building form.",
+        "points": ["[x*x for x in range(5)] builds a list", "{x for x in data} builds a set", "{x: x*x for x in data} builds a dictionary"]
+      },
+      {
+        "label": "Files",
+        "title": "Choose the mode before opening",
+        "body": "Text files preserve data beyond one program run. Use a context manager so the file closes automatically.",
+        "points": ["r reads", "w writes and truncates", "a appends", "x creates only if absent", "t is text; b is binary"]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Functions",
+    "kicker": "Reusable behaviour, recursion, generators, and decorators",
+    "summary": "Define reusable operations, pass data through parameters, return results, and explore Python's functional and generator tools.",
+    "topics": ["Parameters", "Recursion", "lambda", "Generators"],
+    "objectives": [
+      "Define and call functions with suitable parameters.",
+      "Use recursion with a valid base case.",
+      "Apply lambda, map, filter, and reduce.",
+      "Explain generators, closures, and decorators."
+    ],
+    "cards": [
+      {
+        "label": "Definition",
+        "title": "Functions package a task",
+        "body": "A function definition begins with def, gives the function a name and parameters, and contains an indented body.",
+        "points": ["Calling executes the body", "return sends a result to the caller", "A function without an explicit return yields None"]
+      },
+      {
+        "label": "Arguments",
+        "title": "How values enter a function",
+        "body": "Arguments supplied by the caller are matched to parameters in the definition.",
+        "points": ["Positional arguments depend on order", "Keyword arguments name their parameters", "*args collects extra positional arguments", "**kwargs collects extra keyword arguments"]
+      },
+      {
+        "label": "Recursion",
+        "title": "A function may call itself",
+        "body": "A recursive solution reduces a problem to a smaller form of itself. It must have a base case that stops further calls.",
+        "points": ["Base case prevents infinite recursion", "Recursive calls use the call stack", "Iteration may be clearer for simple repetition"]
+      },
+      {
+        "label": "Functional tools",
+        "title": "lambda, map, filter, reduce",
+        "body": "lambda creates a small anonymous function. map transforms items, filter keeps items meeting a condition, and reduce combines a sequence into one result.",
+        "points": ["lambda has a single expression", "map applies to every item", "filter uses truth", "reduce is provided by functools"]
+      },
+      {
+        "label": "Generators",
+        "title": "Produce values lazily",
+        "body": "A generator uses yield to produce a value and suspend its state, resuming later for the next value.",
+        "points": ["Generators are iterable", "Values are produced on demand", "Lazy production can reduce memory use"]
+      },
+      {
+        "label": "Advanced",
+        "title": "Closures and decorators",
+        "body": "A closure remembers values from an enclosing scope. A decorator receives a callable and returns a wrapped or enhanced callable.",
+        "points": ["Functions are first-class objects", "@decorator is convenient application syntax", "Keep wrappers faithful to the original function's purpose"]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Object-Oriented Programming",
+    "kicker": "Model data and behaviour with classes",
+    "summary": "Use classes to combine state and behaviour, then extend designs with inheritance, class features, dunder methods, and properties.",
+    "topics": ["Classes", "Inheritance", "Methods", "Properties"],
+    "objectives": [
+      "Explain abstraction, encapsulation, and inheritance.",
+      "Define classes and instantiate objects.",
+      "Distinguish instance, class, and static methods.",
+      "Customize classes with dunder methods and properties."
+    ],
+    "cards": [
+      {
+        "label": "Principles",
+        "title": "Three OOP foundations",
+        "body": "Abstraction keeps the essential model, encapsulation groups and protects internal details, and inheritance lets a subclass reuse or extend a superclass.",
+        "points": ["A class is a blueprint", "An object is an instance", "Methods describe behaviour", "Attributes hold state"]
+      },
+      {
+        "label": "Construction",
+        "title": "__init__ initializes instances",
+        "body": "Python calls __init__ after a new instance is created. Instance attributes are commonly assigned through self inside this method.",
+        "points": ["self refers to the current instance", "Each class defines only one effective __init__", "Different instances may hold different attribute values"]
+      },
+      {
+        "label": "Inheritance",
+        "title": "Subclass and superclass",
+        "body": "A subclass inherits accessible behaviour from its superclass and may add or override methods.",
+        "points": ["super() accesses superclass behaviour", "Overriding replaces inherited implementation", "isinstance() tests instance relationships"]
+      },
+      {
+        "label": "Method types",
+        "title": "Instance, class, and static",
+        "body": "Instance methods receive self. Class methods receive cls and use @classmethod. Static methods receive neither automatically and use @staticmethod.",
+        "points": ["Class attributes are shared through the class", "Instance attributes belong to an object", "Static methods are utility functions grouped with the class"]
+      },
+      {
+        "label": "Dunder methods",
+        "title": "Integrate with Python syntax",
+        "body": "Special double-underscore methods let objects work naturally with printing, length, calls, arithmetic, and other language operations.",
+        "points": ["__str__ gives a readable string", "__repr__ gives a developer-oriented representation", "__len__ supports len(obj)", "__add__ can define + behaviour"]
+      },
+      {
+        "label": "Properties",
+        "title": "Controlled attribute access",
+        "body": "property() or @property can expose method logic through attribute-like syntax, with optional setters and deleters.",
+        "points": ["Validate values in a setter", "Keep the public interface simple", "A leading underscore convention marks internal-use members"]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Modules & Packages",
+    "kicker": "Organize, reuse, and discover Python code",
+    "summary": "Structure programs into modules and packages, import only what you need, and work with useful standard and third-party libraries.",
+    "topics": ["Modules", "Packages", "Imports", "Standard library"],
+    "objectives": [
+      "Create and explain modules and packages.",
+      "Import modules or selected names correctly.",
+      "Install and inspect third-party packages.",
+      "Use standard modules for common programming tasks."
+    ],
+    "cards": [
+      {
+        "label": "Module",
+        "title": "One Python file, reusable definitions",
+        "body": "A .py file containing valid Python code can act as a module. It may define constants, functions, classes, and executable statements.",
+        "points": ["import module loads the module", "module.name uses dotted access", "A module has its own namespace"]
+      },
+      {
+        "label": "Package",
+        "title": "Modules organized in directories",
+        "body": "A package groups related modules in a directory hierarchy. The textbook emphasizes __init__.py as the package marker and place to define package-level imports.",
+        "points": ["Packages may be nested", "Dotted notation follows the hierarchy", "Keep related responsibilities together"]
+      },
+      {
+        "label": "Imports",
+        "title": "Several ways to bring names in",
+        "body": "Choose an import form that keeps origin and intent clear.",
+        "points": ["import math", "import math as m", "from math import sqrt", "Avoid wildcard imports because they obscure name sources"]
+      },
+      {
+        "label": "Discovery",
+        "title": "Use existing libraries wisely",
+        "body": "Python ships with a broad standard library, while other packages can be installed into an environment with package-management tools.",
+        "points": ["pip list shows installed distributions", "help() explains objects", "dir() lists available names", "Read a package's documentation before relying on it"]
+      },
+      {
+        "label": "Standard library",
+        "title": "Match modules to jobs",
+        "body": "The chapter surveys common modules for randomness, mathematics, dates, filesystems, logging, media, graphics, images, and data work.",
+        "points": ["random: selections and random values", "math: mathematical operations", "datetime: dates and times", "os and os.path: operating-system and path work", "sys: interpreter interaction"]
+      },
+      {
+        "label": "Exam watch",
+        "title": "Import behaviour matters",
+        "body": "import module does not place every module member directly into the current namespace; access members through the module name unless imported explicitly.",
+        "points": ["Aliases change the local reference name", "A module is loaded once per interpreter session in normal use", "Use if __name__ == '__main__' for script-only entry code"]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "GUI Applications",
+    "kicker": "Build event-driven interfaces with Tkinter and Ttk",
+    "summary": "Move from command-line interaction to graphical applications made of windows, widgets, layouts, events, and callbacks.",
+    "topics": ["GUI concepts", "Tkinter", "Widgets", "Events"],
+    "objectives": [
+      "Compare terminal and GUI applications.",
+      "Identify Tkinter and Ttk responsibilities.",
+      "Create and arrange common widgets.",
+      "Bind user actions to callback functions."
+    ],
+    "cards": [
+      {
+        "label": "Interface types",
+        "title": "Terminal versus GUI",
+        "body": "A terminal application uses a command-line interface, typically driven by typed input. A GUI provides graphical widgets that users operate with keyboard and pointing devices.",
+        "points": ["Terminal apps are often efficient for technical workflows", "GUIs are usually more discoverable", "The program logic can be separated from either interface"]
+      },
+      {
+        "label": "Toolkit",
+        "title": "Tkinter and Ttk",
+        "body": "Tkinter exposes the Tk GUI toolkit in Python. tkinter.ttk provides themed widgets with more modern platform-aware styling.",
+        "points": ["import tkinter as tk is clear and common", "Import ttk separately for themed widgets", "Tk supplies the root window and event loop"]
+      },
+      {
+        "label": "Widgets",
+        "title": "Build the interface from components",
+        "body": "A GUI starts with a main window, then adds widgets such as labels, buttons, entries, frames, lists, and menus.",
+        "points": ["A Label displays text", "An Entry accepts one-line text", "A Button triggers an action", "A Frame groups widgets"]
+      },
+      {
+        "label": "Layout",
+        "title": "Geometry managers place widgets",
+        "body": "Tkinter geometry managers calculate widget positions. grid is useful for rows and columns, pack for stacked regions, and place for explicit coordinates.",
+        "points": ["Do not mix pack and grid in the same parent", "Padding improves readability", "Configure resizing for flexible layouts"]
+      },
+      {
+        "label": "Events",
+        "title": "Callbacks make the GUI respond",
+        "body": "A button command or an event binding connects user interaction to a function or method called a callback.",
+        "points": ["Pass the function itself, not its immediate result", "Bindings can receive an event object", "Keep callbacks short and focused"]
+      },
+      {
+        "label": "Rendering",
+        "title": "mainloop keeps the app alive",
+        "body": "The root window's mainloop() processes events and redraws the interface until the application exits.",
+        "points": ["Create widgets before entering mainloop", "Long blocking work freezes the interface", "Update widget state from callbacks"]
+      }
+    ]
+  }
+]

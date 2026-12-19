@@ -1,0 +1,830 @@
+{
+  "1": [
+    {
+      "question": "Which group belongs inside the CPU in the Von Neumann model described in the text?",
+      "options": ["Control unit, ALU, and registers", "Keyboard, display, and printer", "Browser, editor, and shell", "Input, output, and network cable"],
+      "answer": 0,
+      "explanation": "The CPU includes the control unit, arithmetic logic unit (ALU), and registers; memory, input, and output complete the model."
+    },
+    {
+      "question": "Who designed the analytical engine and is often called a father of computers?",
+      "options": ["Alan Turing", "Charles Babbage", "George Boole", "John von Neumann"],
+      "answer": 1,
+      "explanation": "Charles Babbage designed the analytical engine, which anticipated important features of programmable computers."
+    },
+    {
+      "question": "Which contribution is most closely associated with George Boole?",
+      "options": ["The Python language", "The stored-program CPU", "Boolean logic and algebra", "The first graphical interface"],
+      "answer": 2,
+      "explanation": "Boolean logic and Boolean algebra became a mathematical foundation for digital computing."
+    },
+    {
+      "question": "Alan Turing's foundational work is most directly connected to which topic?",
+      "options": ["Computability", "File compression", "GUI layout", "Database indexing"],
+      "answer": 0,
+      "explanation": "The Turing machine provides a foundational model for studying what can be computed."
+    },
+    {
+      "question": "What base does the binary number system use?",
+      "options": ["2", "8", "10", "16"],
+      "answer": 0,
+      "explanation": "Binary is base 2 and represents values using the digits 0 and 1."
+    },
+    {
+      "question": "Why is two's complement important in computer arithmetic?",
+      "options": ["It converts every value into text", "It supports efficient signed-number arithmetic", "It removes the need for memory", "It makes all numbers positive"],
+      "answer": 1,
+      "explanation": "Two's complement is a practical representation for signed integers that makes addition and subtraction efficient."
+    },
+    {
+      "question": "Which ordering moves from the lowest-level language toward the highest-level language?",
+      "options": ["Python, assembly, machine", "Assembly, Python, machine", "Machine, assembly, high-level", "High-level, machine, assembly"],
+      "answer": 2,
+      "explanation": "Machine language is closest to hardware, assembly gives symbolic names to low-level operations, and high-level languages provide greater abstraction."
+    },
+    {
+      "question": "What is an algorithm?",
+      "options": ["A physical part of a CPU", "A finite sequence of steps for solving a problem", "A Python installation folder", "A type of runtime error"],
+      "answer": 1,
+      "explanation": "An algorithm describes the ordered steps needed to solve a problem or complete a task."
+    },
+    {
+      "question": "Which tool describes an algorithm using structured, language-like steps without requiring valid Python syntax?",
+      "options": ["Pseudocode", "A compiler", "A register", "A package manager"],
+      "answer": 0,
+      "explanation": "Pseudocode communicates an algorithm in readable structured steps without binding it to one programming language."
+    },
+    {
+      "question": "Which description best fits Python?",
+      "options": ["A machine language made only of bits", "A high-level, interpreted, general-purpose language", "A hardware description standard only", "A spreadsheet formula language"],
+      "answer": 1,
+      "explanation": "Python is a readable high-level language commonly executed by an interpreter and used across many problem domains."
+    },
+    {
+      "question": "What is the main learning advantage of Python's interactive shell?",
+      "options": ["It permanently stores every project", "It executes entered statements and gives immediate feedback", "It converts Python into hardware", "It prevents all logic errors"],
+      "answer": 1,
+      "explanation": "The interactive shell is useful for experimenting because it evaluates statements immediately."
+    },
+    {
+      "question": "Which activity should occur before implementing a software solution?",
+      "options": ["Delete all tests", "Analyze requirements and design the system", "Maintain the finished system", "Publish without review"],
+      "answer": 1,
+      "explanation": "Understanding the project, analyzing requirements, and designing the system precede implementation."
+    },
+    {
+      "question": "Which statement correctly distinguishes hardware from software?",
+      "options": ["Hardware is physical; software contains programs and instructions", "Hardware is only input; software is only output", "Hardware and software mean exactly the same thing", "Software is physical; hardware is abstract"],
+      "answer": 0,
+      "explanation": "Hardware is the physical computing system, while software supplies the programs and instructions it executes."
+    },
+    {
+      "question": "A problem with a solution computable in polynomial time on a deterministic machine belongs to which class?",
+      "options": ["P", "HTML", "GUI", "ASCII"],
+      "answer": 0,
+      "explanation": "P is the class of problems solvable in polynomial time on a deterministic computational model."
+    },
+    {
+      "question": "Why is Ada Lovelace important in computing history?",
+      "options": ["She designed Python", "She wrote an early algorithm for Babbage's analytical engine", "She invented binary digits", "She built the first transistor"],
+      "answer": 1,
+      "explanation": "Ada Lovelace is widely credited as an early programmer for her work describing an algorithm for the analytical engine."
+    }
+  ],
+  "2": [
+    {
+      "question": "Which is a valid Python identifier?",
+      "options": ["3scores", "total-score", "class", "total_score"],
+      "answer": 3,
+      "explanation": "Identifiers may contain letters, digits, and underscores, but cannot begin with a digit, contain a hyphen, or be a keyword."
+    },
+    {
+      "question": "What does it mean that Python identifiers are case-sensitive?",
+      "options": ["Name and name always refer to the same object", "Only uppercase names are allowed", "score and Score are different names", "Names may not contain underscores"],
+      "answer": 2,
+      "explanation": "Case is significant in Python, so score, Score, and SCORE can identify different objects."
+    },
+    {
+      "question": "Which value has type int?",
+      "options": ["42", "42.0", "'42'", "42j"],
+      "answer": 0,
+      "explanation": "42 is an integer literal; 42.0 is a float, '42' is a string, and 42j is complex."
+    },
+    {
+      "question": "How is the imaginary part of a complex literal written in Python?",
+      "options": ["With i", "With j", "With x", "With #"],
+      "answer": 1,
+      "explanation": "Python complex literals use j, as in 3 + 4j."
+    },
+    {
+      "question": "What is the value of 'Python'[0]?",
+      "options": ["'P'", "'y'", "'n'", "IndexError"],
+      "answer": 0,
+      "explanation": "Sequence indexing starts at 0, so index 0 selects the first character."
+    },
+    {
+      "question": "Which statement about lists and tuples is correct?",
+      "options": ["Both are always unordered", "Lists are mutable; tuples are immutable", "Tuples use key:value pairs", "Lists cannot be indexed"],
+      "answer": 1,
+      "explanation": "Lists allow item changes, while a tuple's items cannot be reassigned after creation."
+    },
+    {
+      "question": "How is a value normally retrieved from a dictionary?",
+      "options": ["By its associated key", "Only by numeric index", "By calling print", "By sorting the dictionary first"],
+      "answer": 0,
+      "explanation": "Dictionaries map unique keys to values, so a key is used to access its value."
+    },
+    {
+      "question": "What is the result of 17 // 5?",
+      "options": ["2", "3", "3.4", "4"],
+      "answer": 1,
+      "explanation": "// performs floor division, so 17 // 5 is 3."
+    },
+    {
+      "question": "What is the result of 17 % 5?",
+      "options": ["2", "3", "3.4", "5"],
+      "answer": 0,
+      "explanation": "% returns the remainder. Dividing 17 by 5 leaves a remainder of 2."
+    },
+    {
+      "question": "Which operator compares two values for equality?",
+      "options": ["=", "==", "is", ":="],
+      "answer": 1,
+      "explanation": "== compares values. = performs assignment, while is compares object identity."
+    },
+    {
+      "question": "What type of value does input() return before explicit conversion?",
+      "options": ["int", "float", "str", "bool"],
+      "answer": 2,
+      "explanation": "input() returns the user's entered text as a string. Convert it explicitly when a numeric type is needed."
+    },
+    {
+      "question": "Which expression is a valid f-string?",
+      "options": ["f'Total: {total}'", "'Total: '(total)", "format f total", "f + 'Total' + {total}"],
+      "answer": 0,
+      "explanation": "An f-string has an f prefix and places expressions inside braces."
+    },
+    {
+      "question": "What defines a code block in Python?",
+      "options": ["Matching braces", "Indentation", "Semicolons", "Line numbers"],
+      "answer": 1,
+      "explanation": "Python uses consistent indentation to group statements into blocks."
+    },
+    {
+      "question": "If x starts as 5, what does x += 3 do?",
+      "options": ["Sets x to 3", "Sets x to 8", "Compares x with 3", "Deletes x"],
+      "answer": 1,
+      "explanation": "Augmented assignment x += 3 is equivalent to assigning x + 3 back to x."
+    },
+    {
+      "question": "Which expression tests whether 'a' appears in 'data'?",
+      "options": ["'a' is 'data'", "'a' == 'data'", "'a' in 'data'", "'data'.has('a')"],
+      "answer": 2,
+      "explanation": "The in operator tests membership in a sequence or collection."
+    }
+  ],
+  "3": [
+    {
+      "question": "Which statement form is best when a code block should run only if one condition is true?",
+      "options": ["if", "if-else", "while", "try"],
+      "answer": 0,
+      "explanation": "A single if statement conditionally executes one block and does nothing when the condition is false."
+    },
+    {
+      "question": "Which structure is designed for exactly two alternative paths?",
+      "options": ["if-else", "for-else", "try-finally", "def-return"],
+      "answer": 0,
+      "explanation": "if-else selects one of two blocks based on a Boolean condition."
+    },
+    {
+      "question": "In an if-elif-else chain, what happens after the first true condition is found?",
+      "options": ["Every remaining branch also runs", "Only that branch runs and the chain ends", "The else branch always runs", "Python restarts the chain"],
+      "answer": 1,
+      "explanation": "Python executes the first matching branch and skips the rest of the chain."
+    },
+    {
+      "question": "What kind of value should an if condition produce?",
+      "options": ["A file object only", "A Boolean or truth-tested value", "A class definition", "A comment"],
+      "answer": 1,
+      "explanation": "Conditions are evaluated for truth, producing a true or false decision."
+    },
+    {
+      "question": "Which loop naturally processes each item in a list?",
+      "options": ["for", "if", "try", "class"],
+      "answer": 0,
+      "explanation": "A for loop iterates through the members of an iterable such as a list."
+    },
+    {
+      "question": "What values are produced by range(3)?",
+      "options": ["1, 2, 3", "0, 1, 2", "0, 1, 2, 3", "3 only"],
+      "answer": 1,
+      "explanation": "range(stop) begins at 0 and excludes the stop value."
+    },
+    {
+      "question": "What values are produced by range(2, 8, 2)?",
+      "options": ["2, 4, 6", "2, 4, 6, 8", "0, 2, 4, 6", "2, 3, 4, 5, 6, 7"],
+      "answer": 0,
+      "explanation": "The range starts at 2, advances by 2, and stops before 8."
+    },
+    {
+      "question": "When is a while loop often the better choice?",
+      "options": ["When the exact iterable is already known", "When repetition depends on a changing condition and the count is unknown", "When defining a class", "When importing a module"],
+      "answer": 1,
+      "explanation": "A while loop repeats based on a condition, making it suitable when the number of iterations is not predetermined."
+    },
+    {
+      "question": "What does break do inside a loop?",
+      "options": ["Skips to the next iteration", "Exits the nearest loop immediately", "Restarts the program", "Pauses until input arrives"],
+      "answer": 1,
+      "explanation": "break terminates the nearest enclosing loop."
+    },
+    {
+      "question": "What does continue do inside a loop?",
+      "options": ["Ends the loop permanently", "Skips the remainder of the current iteration", "Returns a value from a function", "Runs the loop else block immediately"],
+      "answer": 1,
+      "explanation": "continue jumps to the next iteration without running the remaining statements in the current one."
+    },
+    {
+      "question": "When does a loop's else clause run?",
+      "options": ["Only when break exits the loop", "After normal loop completion without break", "Before the first iteration", "Only when the loop body raises an error"],
+      "answer": 1,
+      "explanation": "A loop else clause runs when iteration finishes normally; a break skips it."
+    },
+    {
+      "question": "What is printed? total = 0; for n in range(1, 4): total += n; print(total)",
+      "options": ["3", "6", "10", "Nothing"],
+      "answer": 1,
+      "explanation": "range(1, 4) produces 1, 2, and 3; their sum is 6."
+    },
+    {
+      "question": "What is the main risk in a while loop whose condition never becomes false?",
+      "options": ["A syntax error before execution", "An infinite loop", "Automatic conversion to a for loop", "A missing import"],
+      "answer": 1,
+      "explanation": "Without a state change, break, or other exit, the while loop may continue indefinitely."
+    },
+    {
+      "question": "Which operator should be used to test equality in an if condition?",
+      "options": ["=", "==", "+=", "=>"],
+      "answer": 1,
+      "explanation": "== is the equality comparison operator; = is assignment."
+    },
+    {
+      "question": "Which statement about for and while is correct?",
+      "options": ["A for loop can never be expressed with while", "Any for-style iteration can be rewritten with a while loop and explicit state", "while can only process strings", "for requires an unknown number of iterations"],
+      "answer": 1,
+      "explanation": "A for loop's iteration can be reproduced with a while loop by explicitly managing the position or iterator state."
+    }
+  ],
+  "4": [
+    {
+      "question": "Which error occurs when Python's grammatical rules are broken?",
+      "options": ["Syntax error", "Logic error", "Network timeout", "Key lookup"],
+      "answer": 0,
+      "explanation": "A syntax error means the source code does not follow Python's grammar."
+    },
+    {
+      "question": "A program runs but calculates the wrong total. What kind of problem is this most likely to be?",
+      "options": ["Syntax error", "Logic error", "Import installation", "Indentation token"],
+      "answer": 1,
+      "explanation": "Logic errors produce incorrect results or behaviour even though the code can execute."
+    },
+    {
+      "question": "What exception does int('hello') raise?",
+      "options": ["NameError", "ValueError", "KeyError", "MemoryError"],
+      "answer": 1,
+      "explanation": "The string is a valid input type for int(), but its value cannot be interpreted as an integer."
+    },
+    {
+      "question": "What exception does 10 / 0 raise?",
+      "options": ["ZeroDivisionError", "IndexError", "EOFError", "ImportError"],
+      "answer": 0,
+      "explanation": "Division by numeric zero raises ZeroDivisionError."
+    },
+    {
+      "question": "What exception is raised when code refers to an undefined variable name?",
+      "options": ["NameError", "FileExistsError", "StopIteration", "UnicodeError"],
+      "answer": 0,
+      "explanation": "NameError indicates that Python cannot resolve the referenced name."
+    },
+    {
+      "question": "What exception is most likely when accessing values[99] in a three-item list?",
+      "options": ["KeyError", "IndexError", "TypeError", "AssertionError"],
+      "answer": 1,
+      "explanation": "A list index outside the valid range raises IndexError."
+    },
+    {
+      "question": "Which exception is associated with looking up a missing dictionary key using d[key]?",
+      "options": ["KeyError", "IndexError", "NameError", "OverflowError"],
+      "answer": 0,
+      "explanation": "A direct lookup of a missing dictionary key raises KeyError."
+    },
+    {
+      "question": "Where should code that may raise an anticipated exception be placed?",
+      "options": ["In the try clause", "After finally only", "Inside a comment", "Before the program starts"],
+      "answer": 0,
+      "explanation": "The try block contains the operation whose runtime failure you intend to handle."
+    },
+    {
+      "question": "Why is catching a specific exception usually better than catching Exception immediately?",
+      "options": ["It makes the program use no memory", "It handles the expected failure without hiding unrelated problems", "It prevents syntax errors", "It turns errors into comments"],
+      "answer": 1,
+      "explanation": "Specific handling documents the expected failure and allows unexpected errors to remain visible."
+    },
+    {
+      "question": "When does a try statement's else block run?",
+      "options": ["When the try block finishes without an exception", "Whenever any exception occurs", "Before the try block", "Only after a break statement"],
+      "answer": 0,
+      "explanation": "The else clause is success-only code: it runs when no exception leaves the try block."
+    },
+    {
+      "question": "When does a finally block run?",
+      "options": ["Only after ValueError", "Only when no error occurs", "Whether or not an exception occurs", "Only during syntax checking"],
+      "answer": 2,
+      "explanation": "finally is designed for work that must occur in all exit paths, such as cleanup."
+    },
+    {
+      "question": "Which keyword deliberately triggers an exception?",
+      "options": ["raise", "yield", "pass", "global"],
+      "answer": 0,
+      "explanation": "raise signals a specified exception intentionally."
+    },
+    {
+      "question": "What happens when an assert condition is false?",
+      "options": ["Python silently fixes it", "AssertionError is raised", "The condition becomes true", "The file closes automatically"],
+      "answer": 1,
+      "explanation": "A failed assert raises AssertionError, optionally with a supplied message."
+    },
+    {
+      "question": "What should a user-defined exception class normally inherit from?",
+      "options": ["Exception", "str", "list", "range"],
+      "answer": 0,
+      "explanation": "Custom application exceptions conventionally inherit from Exception or a suitable existing exception subclass."
+    },
+    {
+      "question": "Which operation is a strong candidate for exception handling because external state may change?",
+      "options": ["Writing a comment", "Opening a user-supplied file path", "Naming a variable", "Defining a literal list"],
+      "answer": 1,
+      "explanation": "Files may be missing, inaccessible, or changed, so file access is an unpredictable boundary worth handling carefully."
+    }
+  ],
+  "5": [
+    {
+      "question": "Which Python type represents a sequence of characters?",
+      "options": ["str", "set", "dict", "bool"],
+      "answer": 0,
+      "explanation": "A string is an ordered sequence of characters."
+    },
+    {
+      "question": "What does items[-1] select from a non-empty sequence?",
+      "options": ["The first item", "The final item", "Every item", "No item"],
+      "answer": 1,
+      "explanation": "Negative indexing counts from the end, so -1 selects the last item."
+    },
+    {
+      "question": "For sequence x, what does x[1:4] include?",
+      "options": ["Indices 1, 2, and 3", "Indices 1 through 4", "Only indices 1 and 4", "Every fourth item"],
+      "answer": 0,
+      "explanation": "A slice includes its start index and excludes its stop index."
+    },
+    {
+      "question": "Which operation can be performed on a list but not directly on a tuple?",
+      "options": ["Index an item", "Measure its length", "Reassign one of its items", "Iterate through it"],
+      "answer": 2,
+      "explanation": "Lists are mutable, while tuples do not allow item reassignment."
+    },
+    {
+      "question": "What is a defining property of a set?",
+      "options": ["It stores duplicate values by position", "It contains unique, unordered members", "Every member has a numeric index", "It maps keys to values"],
+      "answer": 1,
+      "explanation": "Sets are unordered collections of unique values."
+    },
+    {
+      "question": "How do you create an empty set?",
+      "options": ["{}", "[]", "set()", "()"],
+      "answer": 2,
+      "explanation": "set() creates an empty set; {} creates an empty dictionary."
+    },
+    {
+      "question": "Which set operator computes the intersection of a and b?",
+      "options": ["a | b", "a & b", "a - b", "a ^ b"],
+      "answer": 1,
+      "explanation": "& returns members that occur in both sets."
+    },
+    {
+      "question": "What does a dictionary store?",
+      "options": ["Only unnamed numbers", "Key:value pairs", "Only unique functions", "Characters in fixed positions"],
+      "answer": 1,
+      "explanation": "A dictionary maps keys to associated values."
+    },
+    {
+      "question": "Why can d.get('missing', 0) be useful?",
+      "options": ["It always deletes the dictionary", "It returns a default instead of raising KeyError", "It converts every value to zero", "It sorts the keys"],
+      "answer": 1,
+      "explanation": "get() may return a provided fallback when a key is absent."
+    },
+    {
+      "question": "What does [n * n for n in range(3)] produce?",
+      "options": ["[0, 1, 4]", "[1, 4, 9]", "{0, 1, 4}", "(0, 1, 4)"],
+      "answer": 0,
+      "explanation": "range(3) produces 0, 1, 2, and the list comprehension squares each value."
+    },
+    {
+      "question": "Which file mode reads an existing text file without writing to it?",
+      "options": ["r", "w", "a", "x"],
+      "answer": 0,
+      "explanation": "r opens a file for reading."
+    },
+    {
+      "question": "What important effect does opening an existing file with mode w have?",
+      "options": ["It preserves everything and appends", "It truncates the existing content", "It guarantees a KeyError", "It makes the file read-only"],
+      "answer": 1,
+      "explanation": "w opens for writing from the beginning and truncates an existing file."
+    },
+    {
+      "question": "Which mode adds new data at the end of an existing file?",
+      "options": ["a", "r", "x", "b"],
+      "answer": 0,
+      "explanation": "Append mode a preserves existing content and writes new content at the end."
+    },
+    {
+      "question": "What is the advantage of with open(path) as file:?",
+      "options": ["It converts the file to a dictionary", "It closes the file automatically when the block ends", "It prevents every possible I/O error", "It always opens in write mode"],
+      "answer": 1,
+      "explanation": "The context manager reliably closes the file when control leaves the with block."
+    },
+    {
+      "question": "Which file method reads one line at a time?",
+      "options": ["readline()", "writelines()", "truncate()", "flush()"],
+      "answer": 0,
+      "explanation": "readline() returns the next line, optionally limited by a size argument."
+    }
+  ],
+  "6": [
+    {
+      "question": "Which keyword begins a named function definition in Python?",
+      "options": ["func", "def", "lambda", "class"],
+      "answer": 1,
+      "explanation": "Python uses def to define a named function or method."
+    },
+    {
+      "question": "What is returned by a function that reaches the end without an explicit return?",
+      "options": ["0", "False", "None", "An empty string"],
+      "answer": 2,
+      "explanation": "Python functions return None when no explicit return value is provided."
+    },
+    {
+      "question": "What distinguishes a positional argument?",
+      "options": ["It is matched according to its order", "It must be a string", "It can only be used once", "It always has a default"],
+      "answer": 0,
+      "explanation": "Positional arguments are matched to parameters by their position in the call."
+    },
+    {
+      "question": "What is an advantage of a keyword argument such as greet(name='Ada')?",
+      "options": ["The parameter being supplied is explicit", "It removes the function body", "It creates a class", "It forces recursion"],
+      "answer": 0,
+      "explanation": "Keyword arguments name the target parameter, which can improve clarity and allow flexible ordering where valid."
+    },
+    {
+      "question": "What does *args collect in a function definition?",
+      "options": ["Extra positional arguments", "Extra keyword arguments", "Only errors", "Imported modules"],
+      "answer": 0,
+      "explanation": "*args collects unmatched positional arguments into a tuple."
+    },
+    {
+      "question": "What does **kwargs collect in a function definition?",
+      "options": ["Extra positional arguments", "Extra keyword arguments", "Only integer arguments", "Return values"],
+      "answer": 1,
+      "explanation": "**kwargs collects unmatched keyword arguments into a dictionary."
+    },
+    {
+      "question": "What is essential for a correct recursive function?",
+      "options": ["A base case that ends the recursion", "A GUI window", "A file opened in append mode", "A wildcard import"],
+      "answer": 0,
+      "explanation": "The base case stops recursive calls; without it, recursion continues until an error occurs."
+    },
+    {
+      "question": "What kind of function does lambda create?",
+      "options": ["A class method", "A small anonymous function", "A recursive generator only", "A file handler"],
+      "answer": 1,
+      "explanation": "lambda creates an unnamed function from a single expression."
+    },
+    {
+      "question": "What does map(function, iterable) conceptually do?",
+      "options": ["Applies the function to every item", "Keeps only false items", "Immediately writes items to a file", "Sorts without using a function"],
+      "answer": 0,
+      "explanation": "map transforms each item by applying the supplied function."
+    },
+    {
+      "question": "What does filter(predicate, iterable) keep?",
+      "options": ["Items for which the predicate is truthy", "Only the first item", "Items that cause errors", "Every item twice"],
+      "answer": 0,
+      "explanation": "filter retains items that satisfy the Boolean test."
+    },
+    {
+      "question": "What is the purpose of reduce in functools?",
+      "options": ["Combine sequence items step by step into one result", "Create a GUI", "Declare a class", "Import every module"],
+      "answer": 0,
+      "explanation": "reduce repeatedly combines accumulated and current values until one result remains."
+    },
+    {
+      "question": "Which keyword makes a function produce values lazily as a generator?",
+      "options": ["yield", "raise", "assert", "global"],
+      "answer": 0,
+      "explanation": "yield produces a value while suspending the function's state for later resumption."
+    },
+    {
+      "question": "What is a key memory advantage of a generator?",
+      "options": ["It produces values on demand rather than storing the full sequence", "It converts all values to bits", "It disables iteration", "It stores every possible result in advance"],
+      "answer": 0,
+      "explanation": "Generators are lazy, so they can process large sequences without materializing every value at once."
+    },
+    {
+      "question": "What does a closure remember?",
+      "options": ["Values from its enclosing scope", "Only global imports", "The user's file password", "Every object in memory"],
+      "answer": 0,
+      "explanation": "A closure retains access to bindings from the enclosing function even after that function returns."
+    },
+    {
+      "question": "What does a decorator usually receive and return?",
+      "options": ["A callable and a callable", "A file and a list only", "An integer and a module", "A loop and a branch"],
+      "answer": 0,
+      "explanation": "A decorator accepts a function or other callable and returns a replacement or wrapped callable."
+    }
+  ],
+  "7": [
+    {
+      "question": "What is a class in object-oriented programming?",
+      "options": ["A blueprint for creating objects", "A single runtime error", "A file mode", "A loop condition"],
+      "answer": 0,
+      "explanation": "A class defines the data and behaviour shared by its instances."
+    },
+    {
+      "question": "What is an object?",
+      "options": ["An instance of a class", "A Python keyword for loops", "A package directory only", "A syntax error"],
+      "answer": 0,
+      "explanation": "An object is a concrete instance created from a class."
+    },
+    {
+      "question": "Which method commonly initializes a new instance's attributes?",
+      "options": ["__len__", "__init__", "__add__", "__repr__"],
+      "answer": 1,
+      "explanation": "Python calls __init__ during instance initialization, where attributes are commonly assigned."
+    },
+    {
+      "question": "What does self refer to inside an instance method?",
+      "options": ["The current object", "The parent package", "The Python interpreter", "The most recent exception"],
+      "answer": 0,
+      "explanation": "self is the conventional first parameter that refers to the instance receiving the method call."
+    },
+    {
+      "question": "What is a class attribute?",
+      "options": ["An attribute defined on and shared through the class", "A variable that can never be read", "A required GUI widget", "A local loop counter only"],
+      "answer": 0,
+      "explanation": "Class attributes belong to the class namespace and can provide shared or default values."
+    },
+    {
+      "question": "Which OOP idea lets a subclass reuse and extend a superclass?",
+      "options": ["Inheritance", "Slicing", "Exception handling", "File truncation"],
+      "answer": 0,
+      "explanation": "Inheritance creates an is-a relationship in which a subclass receives and may extend superclass behaviour."
+    },
+    {
+      "question": "What is super() commonly used for?",
+      "options": ["Accessing superclass methods", "Creating an empty set", "Opening a file", "Stopping a loop"],
+      "answer": 0,
+      "explanation": "super() provides access to behaviour from the next class in the method resolution order, commonly a superclass."
+    },
+    {
+      "question": "What does method overriding mean?",
+      "options": ["A subclass supplies its own implementation of an inherited method", "A method deletes its class", "A function catches every error", "A loop changes its iterable"],
+      "answer": 0,
+      "explanation": "Overriding lets a subclass customize an inherited operation by defining a method with the same name."
+    },
+    {
+      "question": "What is the conventional first parameter of a class method?",
+      "options": ["self", "cls", "args", "root"],
+      "answer": 1,
+      "explanation": "A @classmethod receives the class as its first argument, conventionally named cls."
+    },
+    {
+      "question": "What does @staticmethod change about automatic arguments?",
+      "options": ["Neither self nor cls is supplied automatically", "Both self and cls are always supplied", "Only a file object is supplied", "The method becomes recursive"],
+      "answer": 0,
+      "explanation": "A static method behaves like a regular function placed in a class namespace and receives no automatic instance or class argument."
+    },
+    {
+      "question": "Which dunder method supplies the friendly result of str(obj) and print(obj)?",
+      "options": ["__str__", "__len__", "__new__", "__call__"],
+      "answer": 0,
+      "explanation": "__str__ returns the readable string representation used by str() and normally by print()."
+    },
+    {
+      "question": "Which dunder method allows len(obj) to work?",
+      "options": ["__repr__", "__len__", "__add__", "__init__"],
+      "answer": 1,
+      "explanation": "len() delegates to an object's __len__ method."
+    },
+    {
+      "question": "Why would a class define __add__?",
+      "options": ["To customize the + operator", "To import a package", "To close a window", "To catch a KeyError"],
+      "answer": 0,
+      "explanation": "Special methods such as __add__ let class instances participate in Python operators."
+    },
+    {
+      "question": "What does @property allow a programmer to do?",
+      "options": ["Expose method logic through attribute-style access", "Make every attribute public automatically", "Create a list comprehension", "Replace the event loop"],
+      "answer": 0,
+      "explanation": "A property provides attribute-like syntax backed by getter, setter, or deleter methods."
+    },
+    {
+      "question": "Which OOP principle focuses on hiding internal representation behind a controlled interface?",
+      "options": ["Encapsulation", "Iteration", "Recursion", "Tokenization"],
+      "answer": 0,
+      "explanation": "Encapsulation or information hiding limits dependence on internal implementation details."
+    }
+  ],
+  "8": [
+    {
+      "question": "What can serve as a Python module?",
+      "options": ["A .py file containing valid Python code", "Only a compiled operating system", "A single integer", "A CSS file"],
+      "answer": 0,
+      "explanation": "A Python source file can be imported as a module and may define variables, functions, and classes."
+    },
+    {
+      "question": "What is a package?",
+      "options": ["A directory hierarchy that groups related modules", "A value returned by input()", "A special while loop", "A GUI button"],
+      "answer": 0,
+      "explanation": "Packages organize related modules in directories and can be nested."
+    },
+    {
+      "question": "Which file does the textbook identify as marking and initializing a package directory?",
+      "options": ["__init__.py", "main.css", "package.exe", "README.bin"],
+      "answer": 0,
+      "explanation": "The chapter emphasizes __init__.py as the package file that can define package-level imports and initialization."
+    },
+    {
+      "question": "After import math, how should sqrt normally be called?",
+      "options": ["math.sqrt(9)", "sqrt.math(9)", "import.sqrt(9)", "math->sqrt(9)"],
+      "answer": 0,
+      "explanation": "A normal module import keeps members in the module namespace, accessed with dotted notation."
+    },
+    {
+      "question": "What does from math import sqrt place in the current namespace?",
+      "options": ["The name sqrt", "Every installed package", "The operating system", "A GUI root window"],
+      "answer": 0,
+      "explanation": "The from-import form binds the selected name directly in the importing namespace."
+    },
+    {
+      "question": "What is the effect of import numpy as np?",
+      "options": ["The module is locally referenced by the alias np", "numpy is converted into Python syntax", "Only np.py is installed", "All names become global keywords"],
+      "answer": 0,
+      "explanation": "as assigns a convenient local alias to the imported module."
+    },
+    {
+      "question": "Which command lists distributions installed in the active Python environment?",
+      "options": ["pip list", "python erase", "module break", "sys close"],
+      "answer": 0,
+      "explanation": "pip list displays installed Python distributions for the selected environment."
+    },
+    {
+      "question": "Which built-in is useful for viewing documentation about a module or function?",
+      "options": ["help()", "len()", "sum()", "open()"],
+      "answer": 0,
+      "explanation": "help() displays available documentation for Python objects."
+    },
+    {
+      "question": "Which module is designed for random choices and pseudo-random values?",
+      "options": ["random", "calendar", "logging", "tkinter"],
+      "answer": 0,
+      "explanation": "The random module provides random numbers, selections, shuffling, and related operations."
+    },
+    {
+      "question": "Which module provides functions such as sqrt, sin, and cos for real-number mathematics?",
+      "options": ["math", "os", "sys", "timeit"],
+      "answer": 0,
+      "explanation": "The math module provides standard mathematical constants and functions."
+    },
+    {
+      "question": "Which module is well suited to representing dates and date-time values?",
+      "options": ["datetime", "random", "winsound", "json only"],
+      "answer": 0,
+      "explanation": "datetime supplies date, time, datetime, and duration types."
+    },
+    {
+      "question": "Which module helps a program interact with operating-system features and paths?",
+      "options": ["os", "math", "fractions", "statistics"],
+      "answer": 0,
+      "explanation": "os and os.path provide operating-system and filesystem path operations."
+    },
+    {
+      "question": "Which module exposes information and controls related to the Python interpreter?",
+      "options": ["sys", "random", "calendar", "tkinter.ttk"],
+      "answer": 0,
+      "explanation": "sys connects a program to interpreter details such as arguments, paths, and exit behaviour."
+    },
+    {
+      "question": "What is the purpose of the logging module?",
+      "options": ["Record runtime events with levels and destinations", "Create list comprehensions", "Draw every GUI", "Replace all exceptions"],
+      "answer": 0,
+      "explanation": "Logging records events during program execution and supports configurable severity levels and handlers."
+    },
+    {
+      "question": "What does if __name__ == '__main__': commonly protect?",
+      "options": ["Code intended to run only when the file is executed as a script", "Every module import", "The package installation password", "A file's write permissions"],
+      "answer": 0,
+      "explanation": "The main guard separates script entry behaviour from definitions that should remain safe when imported."
+    }
+  ],
+  "9": [
+    {
+      "question": "How does a terminal-based application usually receive commands?",
+      "options": ["Through a command-line interface", "Only through graphical buttons", "Only through a touch screen", "Through CSS selectors"],
+      "answer": 0,
+      "explanation": "Terminal applications run in a command-line environment and are mainly driven by typed input."
+    },
+    {
+      "question": "What does a GUI provide?",
+      "options": ["Graphical widgets users can operate", "Only binary machine instructions", "A required database", "A replacement for program logic"],
+      "answer": 0,
+      "explanation": "A graphical user interface presents visible controls such as windows, buttons, labels, and fields."
+    },
+    {
+      "question": "Which import convention clearly gives Tkinter the short name tk?",
+      "options": ["import tkinter as tk", "from tk import python", "use tkinter = tk", "include tkinter"],
+      "answer": 0,
+      "explanation": "import tkinter as tk is a common explicit alias that keeps widget origins clear."
+    },
+    {
+      "question": "What does tkinter.ttk provide?",
+      "options": ["Themed widgets", "A database server", "A package installer", "Numeric array operations"],
+      "answer": 0,
+      "explanation": "Ttk provides themed widgets that use more modern, platform-aware styling."
+    },
+    {
+      "question": "What is normally created first in a Tkinter application?",
+      "options": ["The root or main window", "A nested exception", "A binary file", "A package manager"],
+      "answer": 0,
+      "explanation": "The root window is the top-level container to which the rest of the interface is attached."
+    },
+    {
+      "question": "Which widget is used mainly to display text?",
+      "options": ["Label", "Entry", "Button", "Scrollbar"],
+      "answer": 0,
+      "explanation": "A Label presents text or an image without acting as a text input field."
+    },
+    {
+      "question": "Which widget is commonly used for one-line text input?",
+      "options": ["Entry", "Frame", "Label", "Menu"],
+      "answer": 0,
+      "explanation": "Entry is the standard one-line text input widget."
+    },
+    {
+      "question": "Which geometry manager arranges widgets in rows and columns?",
+      "options": ["grid", "pack", "place", "mainloop"],
+      "answer": 0,
+      "explanation": "grid positions widgets in a table-like row and column structure."
+    },
+    {
+      "question": "Which geometry manager is convenient for stacking widgets by side within a parent?",
+      "options": ["pack", "grid", "bind", "config"],
+      "answer": 0,
+      "explanation": "pack arranges widgets against sides of their containing widget."
+    },
+    {
+      "question": "What layout rule avoids common Tkinter geometry conflicts?",
+      "options": ["Do not mix pack and grid inside the same parent", "Never use more than one widget", "Always use place for every interface", "Call mainloop before creating widgets"],
+      "answer": 0,
+      "explanation": "pack and grid should not manage sibling widgets within the same parent container."
+    },
+    {
+      "question": "For Button(command=save), what should be passed as command?",
+      "options": ["The function object save", "The immediate result of save()", "A list containing save", "The string 'command' only"],
+      "answer": 0,
+      "explanation": "Passing save lets Tkinter call it later. Writing save() would execute it immediately during setup."
+    },
+    {
+      "question": "What is a callback?",
+      "options": ["A function invoked in response to an event", "A file mode", "A class attribute only", "A module installation"],
+      "answer": 0,
+      "explanation": "Callbacks connect user or system events to application behaviour."
+    },
+    {
+      "question": "What does mainloop() do?",
+      "options": ["Processes events and keeps the GUI responsive", "Creates a Python package", "Closes every widget immediately", "Converts the GUI to terminal text"],
+      "answer": 0,
+      "explanation": "mainloop runs Tk's event loop, dispatching input and redraw events until the application exits."
+    },
+    {
+      "question": "Why can a long calculation directly inside a callback make a GUI appear frozen?",
+      "options": ["It blocks the event loop from processing redraw and input events", "It changes every Label into an Entry", "It uninstalls Tkinter", "It forces terminal mode"],
+      "answer": 0,
+      "explanation": "Tkinter's main event loop cannot service other events while a long synchronous callback is still running."
+    },
+    {
+      "question": "What is a Frame widget mainly used for?",
+      "options": ["Grouping and organizing other widgets", "Performing floor division", "Catching exceptions", "Installing third-party modules"],
+      "answer": 0,
+      "explanation": "A Frame is a container that helps structure an interface into manageable regions."
+    }
+  ]
+}
