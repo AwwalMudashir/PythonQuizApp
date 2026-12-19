@@ -81,7 +81,7 @@ function footer() {
   return `
     <footer class="site-footer">
       <div><span class="brand-mark small">Py</span><span>PythonPrep</span></div>
-      <p>Study companion based on Harris Wang's <em>Introduction to Computer Programming with Python</em>, Chapters 1–9.</p>
+      <p>Study notes and quizzes based on Harris Wang's <em>Introduction to Computer Programming with Python</em>, Chapters 1–9.</p>
     </footer>
   `
 }
@@ -124,7 +124,7 @@ function renderHome() {
       <div class="mode-grid">
         <article class="mode-card learn-card">
           <div class="mode-icon">${icon('book')}</div>
-          <h3>Learning room</h3>
+          <h3>Study notes</h3>
           <p>Review concise chapter summaries, key distinctions, and common exam topics.</p>
           <ul>
             <li>${icon('check')} 9 chapter-by-chapter guides</li>
@@ -135,7 +135,7 @@ function renderHome() {
         </article>
         <article class="mode-card quiz-card">
           <div class="mode-icon">${icon('target')}</div>
-          <h3>Quiz arena</h3>
+          <h3>Practice quizzes</h3>
           <p>Take a 15-question chapter quiz or a balanced 30-question full-course quiz.</p>
           <ul>
             <li>${icon('check')} Instant score and percentage</li>
@@ -168,7 +168,7 @@ function renderLearn() {
   app.innerHTML = shell(`
     <section class="page-hero compact page-shell">
       <div>
-        <span class="eyebrow">Learning room</span>
+        <span class="eyebrow">Study notes</span>
         <h1>Review the course, chapter by chapter.</h1>
         <p>Choose a chapter to see its key concepts, important distinctions, and exam-focused notes.</p>
       </div>
@@ -252,7 +252,7 @@ function renderChapter() {
         </div>
         <div class="chapter-quiz-cta">
           <div class="mode-icon">${icon('target')}</div>
-          <div><span class="eyebrow">Ready to retrieve?</span><h2>Test Chapter ${chapter.id} in 15 questions.</h2><p>You'll get a score, correct answers, and a clear explanation for every miss.</p></div>
+          <div><span class="eyebrow">Chapter quiz</span><h2>Test Chapter ${chapter.id} in 15 questions.</h2><p>Results include your score, the correct answers, and an explanation for each missed question.</p></div>
           <button class="button primary" type="button" data-action="start-quiz" data-id="${chapter.id}">Start chapter quiz</button>
         </div>
       </div>
@@ -265,16 +265,16 @@ function renderQuizSelect() {
   app.innerHTML = shell(`
     <section class="page-hero compact quiz-page-hero page-shell">
       <div>
-        <span class="eyebrow">Quiz arena</span>
+        <span class="eyebrow">Practice quizzes</span>
         <h1>Choose a quiz.</h1>
-        <p>Choose one chapter for a focused check, or take the balanced all-chapters challenge.</p>
+        <p>Choose a 15-question chapter quiz or take the balanced 30-question course quiz.</p>
       </div>
       <div class="quiz-hero-badge" aria-hidden="true">${icon('target')}<span><b>135</b> questions</span></div>
     </section>
     <section class="quiz-select-section page-shell">
       <article class="all-quiz-card">
         <div>
-          <span class="eyebrow">Full course challenge</span>
+          <span class="eyebrow">Comprehensive quiz</span>
           <h2>All chapters quiz</h2>
           <p>A balanced 30-question mix covering all nine chapters. Ideal for a final revision check.</p>
           <div class="quiz-meta"><span>${icon('layers')} 9 chapters</span><span>${icon('quiz')} 30 questions</span><span>${icon('clock')} Untimed</span></div>
@@ -407,10 +407,10 @@ function submitQuiz() {
 }
 
 function resultMessage(percentage) {
-  if (percentage >= 90) return ['Excellent work', 'You have a strong command of this material. Review the small gaps, then keep the knowledge fresh.']
-  if (percentage >= 75) return ['Solid progress', 'Your foundation is strong. Review the missed explanations and retake the quiz when you are ready.']
-  if (percentage >= 50) return ['Good first pass', 'You have the main shape of the material. Use the review below to target the concepts that need another look.']
-  return ['Keep building', 'This score is a starting point, not a verdict. Return to the chapter cards, then try again with the missed ideas in mind.']
+  if (percentage >= 90) return ['Excellent result', 'You have a strong understanding of this material. Review any missed questions below.']
+  if (percentage >= 75) return ['Good result', 'Review the missed questions and their explanations before moving on.']
+  if (percentage >= 50) return ['More review recommended', 'Use the answer review to identify the topics that need another pass.']
+  return ['Review the chapter notes', 'Return to the relevant chapter notes, then retake the quiz.']
 }
 
 function renderResults() {
@@ -448,7 +448,7 @@ function renderResults() {
     </section>
     <section class="review-section page-shell">
       <div class="review-heading">
-        <div><span class="section-kicker">Answer review</span><h2>Turn every miss into a memory.</h2><p>Compare your choice with the correct answer and read the short explanation.</p></div>
+        <div><span class="section-kicker">Answer review</span><h2>Review your answers</h2><p>Compare your choice with the correct answer and read the explanation.</p></div>
         <div class="filter-tabs" role="group" aria-label="Review filter">
           <button type="button" data-action="review-filter" data-id="missed" class="${state.reviewFilter === 'missed' ? 'active' : ''}">Missed (${missed.length})</button>
           <button type="button" data-action="review-filter" data-id="all" class="${state.reviewFilter === 'all' ? 'active' : ''}">All (${result.review.length})</button>
